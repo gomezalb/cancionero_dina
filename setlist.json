@@ -1,3 +1,16 @@
 {
-  "listas": []
+  "listas": [
+    {
+      "name": "Domingo 6/12",
+      "expira": "2026-12-06",
+      "songs": [
+        "Santo- Upperroom",
+        "Abrenos los cielos",
+        "Portador de tu Gloria",
+        "Cantaré de tu amor - Por mucho tiempo busque",
+        "A Ti el alfa y la omega",
+        "Yo me rindo a Él"
+      ]
+    }
+  ]
 }
