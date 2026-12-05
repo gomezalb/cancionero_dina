@@ -1644,9 +1644,13 @@
   },
   {
     "titulo": "Portador de tu Gloria",
-    "preview": "Los cielos cuentan Tu gloria, Señor,\nel firmamento anuncia Tus obras.\nDe día y noche es oída Tu voz\nproclamando Tu grandeza.\n\n/Y yo proclamaré Tu grandeza y Tu poder.\nAnunciaré con mi vida que Tú eres el Rey.\nY como el cielo y las estrellas\nportador de Tu gloria seré./",
+    "preview": "//Los cielos cuentan Tu gloria, Señor,\nel firmamento anuncia Tus obras.\nDe día y noche es oída Tu voz\nproclamando Tu grandeza.//\n\n//Y yo proclamaré Tu grandeza y Tu poder.\nAnunciaré con mi vida que Tú eres el Rey.\nY como el cielo y las estrellas\nportador de Tu gloria seré.//",
     "slides": [
-      "<b>Los cielos cuentan Tu gloria, Señor,</b><br><b>el firmamento anuncia Tus obras.</b><br><b>De día y noche es oída Tu voz</b><br><b>proclamando Tu grandeza.</b><br><br><b>/Y yo proclamaré Tu grandeza y Tu poder.</b><br><b>Anunciaré con mi vida que Tú eres el Rey.</b><br><b>Y como el cielo y las estrellas</b><br><b>portador de Tu gloria seré./</b>"
+      "<b>//Los cielos cuentan Tu gloria, Señor,</b><br><b>el firmamento anuncia Tus obras.</b><br><b>De día y noche es oída Tu voz</b><br><b>proclamando Tu grandeza.//</b><br><br><b>//Y yo proclamaré Tu grandeza y Tu poder.</b><br><b>Anunciaré con mi vida que Tú eres el Rey.</b><br><b>Y como el cielo y las estrellas</b><br><b>portador de Tu gloria seré.//</b>",
+      "<b>//Los cielos cuentan tu gloria, Señor</b><br><b>El firmamento anuncia tus obras</b><br><b>De día y noche es oída su voz</b><br><b>Proclamando tu grandeza //</b>",
+      "<b>//Y yo proclamaré, tu grandeza y tu poder</b><br><b>Anunciaré con mi vida que tú eres el Rey</b><br><b>Y como el cielo y las estrellas</b><br><b>Portador de tu gloria seré //</b>",
+      "<b>Y si tu poder y tu deidad son visibles en tu creación</b><br><b>Quiero que sean visibles en mi vida, Señor</b>",
+      "<b>//Y yo proclamaré, tu grandeza y tu poder</b><br><b>Anunciaré con mi vida que tú eres el Rey</b><br><b>Y como el cielo y las estrellas</b><br><b>Portador de tu gloria seré //</b>"
     ],
     "carpeta": "Alabanza",
     "tono": "MI",
