@@ -1,15 +1,3 @@
 {
-  "listas": [
-    {
-      "name": "Domingo 13/12",
-      "expira": "2026-12-13",
-      "songs": [
-        "Cuando esta iglesia te alaba",
-        "No hay Dios tan grande como tu",
-        "Cerca de ti (Jesús eres mi buen pastor)",
-        "Inmerecedor",
-        "Yo te busco"
-      ]
-    }
-  ]
+  "listas": []
 }
