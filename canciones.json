@@ -276,6 +276,28 @@
     "youtube": "https://www.youtube.com/watch?v=NEX_uGmxqcg&list=RDNEX_uGmxqcg&start_radio=1"
   },
   {
+    "titulo": "Angeles cantando están",
+    "preview": "Ángeles cantando están, \ntan dulcísima canción\nLas montañas su eco dan, \ncomo fiel contestación",
+    "slides": [
+      "<b>Ángeles cantando están,</b><br><b>tan dulcísima canción</b><br><b>Las montañas su eco dan,</b><br><b>como fiel contestación</b>",
+      "<b>Gloria</b><br><b>en lo alto Gloria</b><br><b>Gloria</b><br><b>en lo alto Gloria a Dios</b>",
+      "<b>Oh venid pronto a Belén,</b><br><b>para contemplar con fe</b><br><b>A Jesús autor del bien,</b><br><b>al recién nacido Rey</b>",
+      "<b>Gloria</b><br><b>en lo alto Gloria</b><br><b>Gloria</b><br><b>en lo alto Gloria a Dios</b>",
+      "<b>Ángeles cantando están,</b><br><b>tan dulcísima canción</b><br><b>Las montañas su eco dan,</b><br><b>como fiel contestación</b>",
+      "<b>Gloria</b><br><b>en lo alto Gloria</b><br><b>Gloria</b><br><b>en lo alto Gloria</b><br><b>en lo alto Gloria</b><br><br><b>en lo alto Gloooo riaaa a Dios</b>"
+    ],
+    "carpeta": "Alabanza",
+    "tono": "RE",
+    "acordes": [
+      "[RE/FA#]Ánge[SOL]les can[LA]tando es[SIm]tán,\n[RE/FA#]tan dul[SOL]císi[LA]ma can[SIm]ción\n[RE/FA#}Las mon[SOL]tañas su [LA]eco [SIm]dan,\n[RE/FA#]como [SOL]fiel con[LA]testa[RE]ción",
+      "[RE]Glooo[MIm]oooo[SIm]oooo[LA]oria\n[RE]en lo alto [SOL][LA]Gloria\n[RE]Glooo[MIm]oooo[SIm]oooo[LA]oria\n[RE]en lo alto [SOL][LA]Gloria a [RE]Dios",
+      "[RE/FA#]Oh ve[SOL]nid pron[LA]to a Be[SIm]lén,\n[RE/FA#]para [SOL]contem[LA]plar con [SIm]fe\n[RE/FA#]A Je[SOL]sús au[LA]tor del [SIm]bien,\n[RE/FA#]al re[SOL]cién na[LA]cido [RE]Rey",
+      "[RE]Glooo[MIm]oooo[SIm]oooo[LA]oria\n[RE]en lo alto [SOL][LA]Gloria\n[RE]Glooo[MIm]oooo[SIm]oooo[LA]oria\n[RE]en lo alto [SOL][LA]Gloria a [RE]Dios",
+      "[RE/FA#]Ánge[SOL]les can[LA]tando es[SIm]tán,\n[RE/FA#]tan dul[SOL]císi[LA]ma can[SIm]ción\n[RE/FA#}Las mon[SOL]tañas su [LA]eco [SIm]dan,\n[RE/FA#]como [SOL]fiel con[LA]testa[RE]ción",
+      "[RE]Glooo[MIm]oooo[SIm]oooo[LA]oria\n[RE]en lo alto [SOL][LA]Gloria\n[RE]Glooo[MIm]oooo[SIm]oooo[LA]oria\n[RE]en lo alto [SOL][LA]Gloria \n[RE]en lo alto [SOL]Glo[LA]ria\n\n[RE]en lo alto [SOL]Gloooo ri[LA]aaa a [RE]Dios"
+    ]
+  },
+  {
     "titulo": "Aquí estás (Way Maker)",
     "preview": "// Aquí estás, te vemos mover\nTe adoraré, Te adoraré\nAquí estás, obrando en mí\nTe adoraré, Te adoraré //",
     "slides": [
