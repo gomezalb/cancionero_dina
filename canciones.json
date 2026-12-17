@@ -1013,6 +1013,33 @@
     ]
   },
   {
+    "titulo": "Gloria en las alturas",
+    "preview": "La razón de celebrar\nEl tiempo de Navidad\nEs porque Cristo nació",
+    "slides": [
+      "<b>La razón de celebrar</b><br><b>El tiempo de Navidad</b><br><b>Es porque Cristo nació</b>",
+      "<b>Él es vida y esperanza</b><br><b>Para la humanidad</b><br><b>Es el hijo de Dios</b>",
+      "<b>Junto con ángeles hoy</b><br><b>Cantemos a una voz</b>",
+      "<b>Gloria en las alturas</b><br><b>Paz en la tierra a los hombres</b><br><b>Gloria en las alturas</b><br><b>Cristo Jesús nació</b>",
+      "<b>El regalo más hermoso</b><br><b>Que Dios al mundo dio</b><br><b>Fue su hijo Jesús</b>",
+      "<b>Vino a darnos vida eterna</b><br><b>Vino a dar salvación</b><br><b>Y a mostrarnos su luz</b>",
+      "<b>Junto con ángeles hoy</b><br><b>Cantemos a una voz</b>",
+      "<b>//Gloria en las alturas</b><br><b>Paz en la tierra a los hombres</b><br><b>Gloria en las alturas</b><br><b>Cristo Jesús nació//</b>"
+    ],
+    "carpeta": "Navidad",
+    "tono": "DO",
+    "youtube": "https://www.youtube.com/watch?v=QE4tf2gXAEI&list=RDQE4tf2gXAEI&start_radio=1",
+    "acordes": [
+      "[LAm7]La ra[FA]zón de cele[DO]brar\nEl tiempo [SOL]de Navi[LAm7]dad\nEs porque[FA] Cristo na[SOL]ció",
+      "[LAm7]Él es [FA]vida y espe[DO]ranza\nPara [SOL]la humani[LAm7]dad\nEs el [FA]hijo de [SOL]Dios",
+      "[REm7]Junto con [DO]ángeles [LA#add2]hoy\n[REm7]Cantemos [DOadd2]a una [FAadd2]voz",
+      "[LAm7]Gloria en [DOadd2/MI]las al[FA]tu[DOadd2/MI]ras\n[FA]Paz en la [RE/FA#]tierra a los [SOL]hombres\n[LAm7]Gloria en [DOadd2/MI]las al[FA]tu[DOadd2/MI]ras\n[REm7]Cristo [SOL]Jesús na[DO]ció[SOL/SI][LAm7][FA][DO][SOL/SI][FA]",
+      "[LAm7]El re[FA]galo más her[DO]moso\nQue Dios [SOL]al mundo [LAm7]dio\nFue su [FA]hijo Je[SOL]sús",
+      "[LAm7]Vino a [FA]darnos vida [DO]eterna\nVino a [SOL]dar salva[LAm7]ción\nY a mos[FA]trarnos su [SOL]luz",
+      "[REm7]Junto con [DO]ángeles [LA#add2]hoy\n[REm7]Cantemos [DOadd2]a una [FAadd2]voz",
+      "[LAm7]Gloria en [DOadd2/MI]las al[FA]tu[DOadd2/MI]ras\n[FA]Paz en la [RE/FA#]tierra a los [SOL]hombres\n[LAm7]Gloria en [DOadd2/MI]las al[FA]tu[DOadd2/MI]ras\n[REm7]Cristo [SOL]Jesús na[DO]ció[SOL/SI][LAm7][FA][DO][SOL/SI][FA]"
+    ]
+  },
+  {
     "titulo": "Glorioso día",
     "preview": "Mi vergüenza me sepultó\nYo buscaba un salvador\nMas tu perdón me liberó",
     "slides": [
