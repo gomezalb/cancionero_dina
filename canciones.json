@@ -1614,11 +1614,16 @@
     "preview": "Noche de paz, noche de amor.\nTodo duerme en derredor.\nEntre los astros que esparcen su luz,\nbella anunciando al niñito Jesús,\nbrilla la estrella de paz,\nbrilla la estrella de paz.",
     "slides": [
       "<b>Noche de paz, noche de amor.</b><br><b>Todo duerme en derredor.</b><br><b>Entre los astros que esparcen su luz,</b><br><b>bella anunciando al niñito Jesús,</b><br><b>brilla la estrella de paz,</b><br><b>brilla la estrella de paz.</b>",
-      "<b>Noche de paz, noche de amor.</b><br><b>Oye humilde, fiel pastor:</b><br><b>coros celestes proclaman salud,</b><br><b>gracias y glorias en gran plenitud,</b><br><b>por nuestro buen Redentor,</b><br><b>por nuestro buen Redentor.</b>",
+      "<b>Noche de paz, noche de amor.</b><br><b>Oye humilde, fiel pastor:</b><br><b>coros celestes anuncian salud,</b><br><b>gracias y glorias en gran plenitud,</b><br><b>por nuestro buen Redentor,</b><br><b>por nuestro buen Redentor.</b>",
       "<b>Noche de paz, noche de amor.</b><br><b>Ved qué bello resplandor</b><br><b>Luce en el rostro del niño Jesús,</b><br><b>en el pesebre, del mundo la Luz;</b><br><b>astro de eterno fulgor,</b><br><b>astro de eterno fulgor.</b>"
     ],
     "carpeta": "Navidad",
-    "tono": "LA"
+    "tono": "LA",
+    "acordes": [
+      "[LA]Noche de paz, noche de amor.\n[MI]Todo duerme en [LA]derredor.\n[RE]Entre los astros que es[LA]parcen su luz,\n[RE]bella anunciando al ni[LA]ñito Jesús,\n[MI]brilla la estrella de [LA]paz,\n[LA]brilla la es[MI]trella de [LA]paz.[RE][LA]",
+      "[LA]Noche de paz, noche de amor.\n[MI]Oye humilde, [LA]fiel pastor:\n[RE]coros celestes que a[LA]nuncian salud,\n[RE]gracias y glorias en [LA]gran plenitud,\n[MI]por nuestro buen Reden[LA]tor,\n[LA]por nuestro [MI]buen Reden[LA]tor.[RE][LA]",
+      "[LA]Noche de paz, noche de amor.\n[MI]Ved qué bello [LA]resplandor\n[RE]Luce en el rostro del [LA]niño Jesús,\n[RE]en el pesebre, del [LA]mundo la Luz;\n[MI]astro de eterno ful[LA]gor,\n[LA]astro de e[MI]terno ful[LA]gor.[RE][LA]"
+    ]
   },
   {
     "titulo": "Para exaltarte",
