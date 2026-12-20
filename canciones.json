@@ -1610,6 +1610,17 @@
     ]
   },
   {
+    "titulo": "Noche de paz",
+    "preview": "Noche de paz, noche de amor.\nTodo duerme en derredor.\nEntre los astros que esparcen su luz,\nbella anunciando al niñito Jesús,\nbrilla la estrella de paz,\nbrilla la estrella de paz.",
+    "slides": [
+      "<b>Noche de paz, noche de amor.</b><br><b>Todo duerme en derredor.</b><br><b>Entre los astros que esparcen su luz,</b><br><b>bella anunciando al niñito Jesús,</b><br><b>brilla la estrella de paz,</b><br><b>brilla la estrella de paz.</b>",
+      "<b>Noche de paz, noche de amor.</b><br><b>Oye humilde, fiel pastor:</b><br><b>coros celestes proclaman salud,</b><br><b>gracias y glorias en gran plenitud,</b><br><b>por nuestro buen Redentor,</b><br><b>por nuestro buen Redentor.</b>",
+      "<b>Noche de paz, noche de amor.</b><br><b>Ved qué bello resplandor</b><br><b>Luce en el rostro del niño Jesús,</b><br><b>en el pesebre, del mundo la Luz;</b><br><b>astro de eterno fulgor,</b><br><b>astro de eterno fulgor.</b>"
+    ],
+    "carpeta": "Navidad",
+    "tono": "LA"
+  },
+  {
     "titulo": "Para exaltarte",
     "preview": "Uoh-oh-    \nUoh-oh \nUoh-oh \n\nAun siendo inocente\nEn esa cruz te diste por amor\nLibertad me entregaste\nBorraste mi pasado\nVolví a nacer\nMe diste salvación\nA la muerte tu amor venció",
     "slides": [
