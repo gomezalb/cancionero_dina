@@ -1,3 +1,18 @@
 {
-  "listas": []
+  "listas": [
+    {
+      "name": "Domingo 27 - Bautismos",
+      "expira": "2026-12-27",
+      "songs": [
+        "Abrenos los cielos",
+        "Glorioso día",
+        "Gracias Dios - Vagando en la oscuridad",
+        "El Dios que adoramos",
+        "Quién dices que soy",
+        "Jesucristo Basta",
+        "Hay Libertad (IBI)",
+        "Gracia Sublime"
+      ]
+    }
+  ]
 }
